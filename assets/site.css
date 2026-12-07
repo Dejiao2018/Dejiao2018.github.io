@@ -193,8 +193,6 @@ p, li { text-wrap: pretty; }
 .cols2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; }
 .cols3 > div, .cols2 > div { border-top: 1px solid var(--hair2); padding-top: 18px; }
 .cols3 p, .cols2 p { margin: 0; }
-/* the thesis summary sits under the thesis quote */
-.chapter p.thesis { margin: 36px 0 0; }
 .more { font-size: var(--t5); }
 
 /* ---------- figures ---------- */
