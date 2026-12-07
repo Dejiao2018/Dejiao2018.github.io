@@ -88,7 +88,7 @@ a:hover { text-decoration: underline; }
 b, strong { font-weight: 500; color: var(--ink); }
 .m { font-family: var(--mono); font-size: var(--t6); letter-spacing: .06em; }
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--pad); }
-h1, h2, h3, .meta, .role, figcaption, .quote { text-wrap: balance; }
+h1, h2, h3, .meta, .role, figcaption { text-wrap: balance; }
 p, li { text-wrap: pretty; }
 .nobr { white-space: nowrap; }
 .skip { position: absolute; left: -9999px; top: 12px; }
@@ -199,9 +199,6 @@ p, li { text-wrap: pretty; }
 figure { margin: 0; }
 
 
-/* pull quote */
-.quote { font: 400 var(--t2)/1.28 var(--serif); color: var(--ink); letter-spacing: -.005em; margin: 0 0 20px; max-width: 16em; }
-.quote-by { font: 500 var(--t6)/1.7 var(--mono); letter-spacing: .06em; color: var(--muted); margin: 0; }
 
 /* ---------- papers ---------- */
 .ch-head-row { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
